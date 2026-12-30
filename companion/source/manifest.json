@@ -1,0 +1,8 @@
+{
+	"name": "project.factory",
+	"version": "0.2.0",
+	"title": "Project factory pilot",
+	"description": "Optional factory management for one pinned project standing session.",
+	"default": "off",
+	"requires": ["ultimate.agent", "pi.harness"]
+}

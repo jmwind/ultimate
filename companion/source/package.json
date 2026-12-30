@@ -1,0 +1,17 @@
+{
+	"name": "project-factory-pilot",
+	"version": "0.2.0",
+	"private": true,
+	"type": "module",
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "1.12.0"
+	},
+	"license": "MIT",
+	"keywords": [
+		"pi-roam-plugin"
+	],
+	"description": "Optional factory management for one pinned project standing session.",
+	"devDependencies": {
+		"@earendil-works/pi-roam": "1.12.0"
+	}
+}

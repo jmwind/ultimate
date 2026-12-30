@@ -35,6 +35,7 @@ import { isRewritten } from "../shared/rewritten.ts";
 import { followWindows, type Windows } from "../shared/windows.ts";
 import { compacting } from "./compact.ts";
 import { GlobalKind, type GlobalMemoryLine, type MemoryLine, StandingKind } from "./contract.ts";
+import { factorySection, factoryTool } from "./factory-tool.ts";
 import { indexLine } from "./memory.ts";
 import { indexIn, placeNote } from "./note.ts";
 import { State } from "./own.ts";
@@ -181,6 +182,7 @@ export default defineFacet((host) => {
 					...(isStanding(read.session.value)
 						? [
 								remember(held.thing),
+								factoryTool(isMain, session),
 								ownRepositorySettings(),
 								coordinatorModel(),
 								configureProject(),
@@ -190,7 +192,7 @@ export default defineFacet((host) => {
 						: []),
 				],
 				...(isStanding(read.session.value) && { description: NAMESPACE }),
-				prompt: [standingSection(ULTIMATE), memorySection(held, MEMORY_INTRO, true)],
+				prompt: [standingSection(ULTIMATE), factorySection, memorySection(held, MEMORY_INTRO, true)],
 				again: againWhen([read.session], isStanding),
 			};
 		});

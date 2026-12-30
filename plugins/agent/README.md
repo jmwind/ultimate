@@ -11,6 +11,7 @@ summaries and restarts. A Pi can also have one such session above all projects, 
 - **So it does** with the project's skills, session defaults and functions, and it puts a coordinator whose model fails on another one ([setup](../setup/README.md#a-projects-other-settings-and-a-coordinators-model-by-its-ultimate)).
 - **Skills of the project's own** are folders with a `SKILL.md` in the repository's `.pi/skills/`; @ultimate writes one through a branch like any change ([setup](../setup/README.md#skills)).
 - **Talk to it** as to any agent. Changes to files it hands to branches (`ultimate.branches`), questions and reviews to helpers (`ultimate.crew`).
+- **Optional project factories:** with a compatible Kurowire provider, describe the outcome instead of naming workers. See [access, follow-up and daily review](docs/factories.md).
 - **Project memory** is a page of its own, and the same list on its Settings page: decisions, facts and lessons that no file holds, each with the conversation it was learned in. **Forget** deletes one for everyone.
   To have something kept, say it: "Remember that we write British English."
 - **If its session is gone:** an archived one is restored from the note under the message box; a deleted one is made anew, and the memory stays.
